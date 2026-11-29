@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — a physics sandbox game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #1d232c;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 1280 / 480;
+    display: block;
+    background: #a9d3e8;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #help {
+    color: #9fb0c3;
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+  #help b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480"></canvas>
+  <div id="help">
+    <b>1-8</b> pick a tool &nbsp;·&nbsp; click to place, drag to aim a plank &nbsp;·&nbsp;
+    drag any part to move it &nbsp;·&nbsp; right-click to erase &nbsp;·&nbsp;
+    <b>Space</b> pause &nbsp;·&nbsp; <b>R</b> rebuild &nbsp;·&nbsp; <b>N</b> next yard &nbsp;·&nbsp; <b>M</b> mute
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
